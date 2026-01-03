@@ -1,0 +1,18 @@
+# Virtual environments
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+
+# Data / outputs
+output/
+dataset/
+train/
+test/
+*.zip
